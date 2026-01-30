@@ -121,3 +121,8 @@ GitHub: https://github.com/abhay-chayal
 ---
 
 ⭐ If you like this project, consider giving it a star!
+
+<img width="1911" height="982" alt="image" src="https://github.com/user-attachments/assets/6b299d21-3f69-4375-8668-782ac892743a" />
+<img width="1676" height="927" alt="image" src="https://github.com/user-attachments/assets/4b514841-162e-4ba2-8d4f-046ff3d63522" />
+<img width="1706" height="923" alt="image" src="https://github.com/user-attachments/assets/e18b300d-d75f-497c-bdf7-ed4f15f0670c" />
+
