@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dev-Detective | Prodesk IT</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="https://kit.fontawesome.com/your-fontawesome-key.js" crossorigin="anonymous"></script>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Dev-Detective</h1>
+            <div class="mode-toggle">
+                <button id="singleModeBtn" class="active">🔍 Single Search</button>
+                <button id="battleModeBtn">⚔️ Battle Mode</button>
+            </div>
+        </header>
+
+        <div class="search-container">
+            <div class="input-group" id="singleInput">
+                <input type="text" id="usernameInput" placeholder="Enter GitHub username...">
+            </div>
+            <div class="input-group hidden" id="battleInputs">
+                <input type="text" id="user1Input" placeholder="User 1">
+                <span>VS</span>
+                <input type="text" id="user2Input" placeholder="User 2">
+            </div>
+            <button id="searchBtn">SEARCH</button>
+        </div>
+
+        <div id="loading" class="hidden">Loading...</div>
+        <div id="errorMessage" class="error-msg hidden"></div>
+
+        <div class="display-area" id="displayArea">
+            <div class="placeholder-text">Scan a Developer to begin...</div>
+        </div>
+    </div>
+    <script src="scripts.js"></script>
+</body>
+</html>
